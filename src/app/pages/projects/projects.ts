@@ -79,7 +79,7 @@ export class Projects {
       description: 'Developed an email data breach detection system that checks whether an email address has appeared in known data breaches through an external open source breach-checking API.',
       technologies: ['React.js', 'JavaScript', 'HTML', 'CSS', 'REST API'],
       github: 'https://github.com/AKASHGATAIT/breach-guardian',
-      demo: ''
+      demo: 'https://breach-guardian-pied.vercel.app/'
     }
   ];
 
