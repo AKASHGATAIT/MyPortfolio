@@ -27,16 +27,16 @@ export class Education {
         'Microprocessors', 'Database Management', 'Computer Networks', 'Signal and System']
     },
     {
-      degree: 'Higher Secondary (12th)',
-      stream: 'Science',
-      institution: 'Gomakpota Gunadhar Vidyamandir High School',
+      degree: 'West Bengal Council of Higher Secondary Education',
+      stream: 'SCIENCE',
+      institution: 'GOMAKPOTA GUNADHAR VIDYAMANDIR(HIGH SCHOOL)',
       location: 'West Bengal, India',
       duration: '2020 - 2022',
       score: '87 Percent',
       status: 'Completed',
       icon: '📚',
-      description: 'Completed higher secondary education with a focus on science and mathematics.',
-      subjects: ['Physics', 'Chemistry', 'Mathematics', 'English', 'Bengali', 'Biology']
+      description: 'Completed Higher Secondary Education in the Science stream, studying Physics, Chemistry, Mathematics, and developing analytical thinking, problem-solving, and a strong foundation in scientific concepts.',
+      subjects: ['BENGALI', 'ENGLISH', 'PHYSICS', 'CHEMISTRY', 'MATHEMATICS', 'BIOLOGICAL SCIENCE']
     },
     {
       degree: 'West Bengal Board of Secondary Education',
@@ -66,12 +66,12 @@ export class Education {
 
   // Higher Secondary (12th) Results
   higherSecondaryResults = [
-    { subject: 'Bengali', fullMarks: 100, obtained: 85, grade: 'A' },
-    { subject: 'English', fullMarks: 100, obtained: 82, grade: 'A' },
-    { subject: 'Physics', fullMarks: 100, obtained: 88, grade: 'A' },
-    { subject: 'Chemistry', fullMarks: 100, obtained: 86, grade: 'A' },
-    { subject: 'Mathematics', fullMarks: 100, obtained: 90, grade: 'A+' },
-    { subject: 'Biology', fullMarks: 100, obtained: 91, grade: 'A+' }
+    { subject: 'BENGALI', fullMarks: 100, obtained: 66, grade: 'B+' },
+    { subject: 'ENGLISH', fullMarks: 100, obtained: 76, grade: 'A' },
+    { subject: 'PHYSICS', fullMarks: 100, obtained: 90, grade: 'O' },
+    { subject: 'CHEMISTRY', fullMarks: 100, obtained: 86, grade: 'A+' },
+    { subject: 'MATHEMATICS', fullMarks: 100, obtained: 88, grade: 'A+' },
+    { subject: 'BIOLOGICAL SCIENCE', fullMarks: 100, obtained: 95, grade: 'O' }
   ];
 
   // Secondary (10th) Results
