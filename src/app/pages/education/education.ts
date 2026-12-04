@@ -39,16 +39,16 @@ export class Education {
       subjects: ['Physics', 'Chemistry', 'Mathematics', 'English', 'Bengali', 'Biology']
     },
     {
-      degree: 'Secondary Education (10th)',
-      stream: 'General Education',
-      institution: 'Gomakpota Gunadhar Vidyamandir High School',
+      degree: 'West Bengal Board of Secondary Education',
+      stream: 'GENERAL EDUCATION',
+      institution: 'GOMAKPOTA GUNADHAR VIDYAMANDIR(HIGH SCHOOL)',
       location: 'Gomakpota, Narayanchak, Paschim Medinipur, West Bengal, India - 721154',
       duration: '2019 - 2020',
-      score: '68 Percentage',
+      score: '66.85 Percentage',
       status: 'Completed',
       icon: '🏫',
-      description: 'Built a strong foundation in mathematics, science and general education.',
-      subjects: ['Bengali', 'English', 'Mathematics', 'Physical Science', 'Biology', 'Geography', 'History']
+      description: 'Built a foundation in Mathematics, Science and General education.',
+      subjects: ['BENGALI', 'ENGLISH', 'MATHEMATICS', 'PHYSICAL SCIENCE', 'LIFE SCIENCE', 'HISTORY', 'GEOGRAPHY']
     }
   ];
 
@@ -76,13 +76,13 @@ export class Education {
 
   // Secondary (10th) Results
   secondaryResults = [
-    { subject: 'Bengali', fullMarks: 100, obtained: 70, grade: 'B' },
-    { subject: 'English', fullMarks: 100, obtained: 72, grade: 'B' },
-    { subject: 'Mathematics', fullMarks: 100, obtained: 65, grade: 'B' },
-    { subject: 'Physical Science', fullMarks: 100, obtained: 68, grade: 'B' },
-    { subject: 'Biology', fullMarks: 100, obtained: 70, grade: 'B' },
-    { subject: 'Geography', fullMarks: 100, obtained: 67, grade: 'B' },
-    { subject: 'History', fullMarks: 100, obtained: 64, grade: 'B' }
+    { subject: 'BENGALI', fullMarks: 100, obtained: 67, grade: 'A' },
+    { subject: 'ENGLISH', fullMarks: 100, obtained: 73, grade: 'A' },
+    { subject: 'MATHEMATICS', fullMarks: 100, obtained: 61, grade: 'A' },
+    { subject: 'PHYSICAL SCIENCE', fullMarks: 100, obtained: 62, grade: 'A' },
+    { subject: 'LIFE SCIENCE', fullMarks: 100, obtained: 69, grade: 'A' },
+    { subject: 'HISTORY', fullMarks: 100, obtained: 65, grade: 'A' },
+    { subject: 'GEOGRAPHY', fullMarks: 100, obtained: 71, grade: 'A' }
   ];
 
 }
