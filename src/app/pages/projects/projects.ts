@@ -73,12 +73,12 @@ export class Projects {
       title: 'Breach Guardian',
       category: 'Cybersecurity',
       subtitle: 'Email Data Breach Detection',
-      duration: 'Project Development',
+      duration: 'June 2025 - Sept 2025',
       icon: 'fa-solid fa-shield-halved',
       color: 'cyan',
-      description: 'Developed an email data breach detection system that checks whether an email address has appeared in known data breaches through an external breach-checking API.',
-      technologies: ['React.js', 'TypeScript', 'Node.js', 'JavaScript', 'HTML5', 'CSS3', 'REST API'],
-      github: 'https://github.com/yourusername/breach-guardian',
+      description: 'Developed an email data breach detection system that checks whether an email address has appeared in known data breaches through an external open source breach-checking API.',
+      technologies: ['React.js', 'JavaScript', 'HTML', 'CSS', 'REST API'],
+      github: 'https://github.com/AKASHGATAIT/breach-guardian',
       demo: ''
     }
   ];
