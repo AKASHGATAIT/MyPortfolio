@@ -24,21 +24,21 @@ export class SkillExperience {
       Title: 'Frontend Development',
       Description: 'Building responsive and interactive user interfaces',
       Icon: 'fa-solid fa-code',
-      SubjectKnown: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'Angular', 'React.js', 'Bootstrap',]
+      SubjectKnown: ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'Angular', 'React.js', 'Bootstrap',]
     },
 
     {
       Title: 'Backend Development',
       Description: 'Developing APIs and server-side applications',
       Icon: 'fa-solid fa-server',
-      SubjectKnown: ['C#', 'ASP.NET Core', 'Entity Framework Core', 'Node.js', 'Express.js', 'REST API', 'JWT Authentication']
+      SubjectKnown: ['C#', 'ASP.NET Core', 'Entity Framework Core', 'REST API', 'JWT Authentication']
     },
 
     {
       Title: 'Database Management',
       Description: 'Database design, queries and data management',
       Icon: 'fa-solid fa-database',
-      SubjectKnown: ['SQL Server', 'MySQL', 'MongoDB', 'SQL', 'Database Design', 'CRUD Operations', 'Database Normalization']
+      SubjectKnown: ['SQL Server', 'MySQL', 'SQL', 'Database Design', 'CRUD Operations', 'Database Normalization']
     },
 
     {
@@ -52,7 +52,7 @@ export class SkillExperience {
       Title: 'Programming & Core Skills',
       Description: 'Programming fundamentals and problem solving',
       Icon: 'fa-solid fa-laptop-code',
-      SubjectKnown: ['C', 'Java', 'Data Structures', 'Algorithms', 'OOP', 'Problem Solving']
+      SubjectKnown: ['C', 'Java', 'Data Structures', 'Algorithms', 'Object Oriented Programming', 'Problem Solving']
     }
   ];
 
