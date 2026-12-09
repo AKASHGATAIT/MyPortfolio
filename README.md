@@ -1,59 +1,115 @@
-# MyApp
+# 🌐 Personal Portfolio Website
+Welcome to my Personal Portfolio Website!
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.24.
+This portfolio showcases my skills, technical knowledge, projects, and professional journey as a developer. It is designed to provide an overview of my work, experience, and interests in web development.
 
-## Development server
+## 🚀 About the Project
+The Personal Portfolio Website is developed using Angular to create a responsive and interactive platform where visitors can explore my technical skills, completed projects, educational background, and contact information.
+The main goal of this project is to present my developer profile professionally and make it easy for recruiters and visitors to learn more about my work.
 
-To start a local development server, run:
+## ✨ Features
+
+- **Home:** Introduction and personal profile.
+- **About Me:** Information about my background and interests.
+- **Skills:** Display of technical skills and technologies.
+- **Projects:** Showcase of my development projects.
+- **Education:** Academic background and qualifications.
+- **Contact:** Contact information and communication options.
+- **Responsive Design:** User-friendly layout for desktop, tablet, and mobile devices.
+- **Interactive UI:** Smooth navigation and engaging user interface.
+
+## 🛠️ Technologies Used
+
+- Angular
+- TypeScript
+- HTML
+- CSS
+- Angular Material Ui
+
+## 📂 Project Structure
+
+```text
+PersonalPortfolio/
+│
+├── src/
+│   ├── app/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   └── app.component.ts
+│   │
+│   ├── assets/
+│   ├── index.html
+│   └── styles.css
+│
+├── angular.json
+├── package.json
+├── tsconfig.json
+├── tsconfig.app.json
+└── README.md
+```
+
+*Note: The folder structure above is a sample. Update it to match your actual project.*
+
+## ⚙️ Installation and Setup
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+gh repo clone AKASHGATAIT/MyPortfolio
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Run the Development Server
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### 4. Open in Browser
 
-## Code scaffolding
+Visit:
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```text
+http://localhost:4200/
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 📸 Screenshots
 
-```bash
-ng generate --help
-```
+<img width="1440" height="771" alt="image" src="https://github.com/user-attachments/assets/20ef2f36-aa77-4f5a-bf96-76c6390d5e7d" />
 
-## Building
 
-To build the project run:
+## 🎯 Project Objectives
 
-```bash
-ng build
-```
+- Build a professional online developer portfolio.
+- Improve development skills.
+- Practice responsive web design.
+- Showcase technical skills and development projects.
+- Create an online platform for professional networking and career opportunities.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## 🔮 Future Improvements
 
-## Running unit tests
+- Add a downloadable resume.
+- Integrate a working contact form.
+- Add project filtering functionality.
+- Improve animations and transitions.
+- Deploy the website with a vercel.app.
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## 👨‍💻 Author
 
-```bash
-ng test
-```
+**Akash Gatait**
 
-## Running end-to-end tests
+- GitHub: https://github.com/AKASHGATAIT
+- LinkedIn: https://www.linkedin.com/in/akash-gatait/
+- Portfolio: https://myportfolio-xi-eight-95.vercel.app/
 
-For end-to-end (e2e) testing, run:
+## 📄 License
 
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+This project is open-source and available under the MIT License.
