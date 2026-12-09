@@ -64,7 +64,7 @@ export class Projects {
       color: 'orange',
       description: 'Created an interactive sorting visualization platform that demonstrates how sorting algorithms work step by step. Users can generate random arrays and select different sorting algorithms.',
       technologies: ['Java', 'DSA', 'Algorithms', 'OOP', 'Also build this Project using JavaScript'],
-      github: 'JAVA: https://github.com/AKASHGATAIT/SortingVisualization_JAVA/tree/main and Javascript: https://github.com/AKASHGATAIT/Sorting_Visualizer',
+      github: 'https://github.com/AKASHGATAIT/SortingVisualization_JAVA/tree/main,
       // github_for_JavaScript: 'https://github.com/AKASHGATAIT/Sorting_Visualizer',
       demo: 'https://sorting-visualizer-omega-silk.vercel.app/'
     },
