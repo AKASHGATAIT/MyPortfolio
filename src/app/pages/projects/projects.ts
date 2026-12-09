@@ -10,7 +10,7 @@ import { CommonModule } from '@angular/common';
 })
 export class Projects {
   selectedCategory = 'All';
-  categories = ['All', 'Full Stack', 'AI / ML', 'Embedded Systems', 'Java / DSA', 'Cybersecurity'];
+  categories = ['All', 'Full Stack', 'AI / ML', 'Embedded Systems', 'Java or JavaScript , DSA', 'Cybersecurity'];
   projectsList = [
     {
       id: 1,
@@ -57,15 +57,16 @@ export class Projects {
     {
       id: 4,
       title: 'Sorting Algorithm Visualization',
-      category: 'Java / DSA',
+      category: 'Java or JavaScript , DSA',
       subtitle: 'Java & Data Structures',
       duration: 'June 2025 - July 2025',
       icon: 'fa-solid fa-chart-column',
       color: 'orange',
       description: 'Created an interactive sorting visualization platform that demonstrates how sorting algorithms work step by step. Users can generate random arrays and select different sorting algorithms.',
-      technologies: ['Java', 'DSA', 'Algorithms', 'OOP'],
-      github: 'https://github.com/yourusername/sorting-visualization',
-      demo: ''
+      technologies: ['Java', 'DSA', 'Algorithms', 'OOP', 'Also build this Project using JavaScript'],
+      github: 'JAVA: https://github.com/AKASHGATAIT/SortingVisualization_JAVA/tree/main and Javascript: https://github.com/AKASHGATAIT/Sorting_Visualizer',
+      // github_for_JavaScript: 'https://github.com/AKASHGATAIT/Sorting_Visualizer',
+      demo: 'https://sorting-visualizer-omega-silk.vercel.app/'
     },
 
     {
