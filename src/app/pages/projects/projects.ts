@@ -21,7 +21,7 @@ export class Projects {
       icon: 'fa-solid fa-cart-shopping',
       color: 'blue',
       description: 'A full-stack Student Management System built with Angular, ASP.NET Core Web API, C#, and SQL Server, featuring JWT authentication, role-based access, and student record management with CRUD operations.',
-      technologies: ['Angular, TypeScript, HTML, CSS, Angular Material, C#, ASP.NET Core Web API, SQL Server, JWT Authentication, Swagger'],
+      technologies: ['Angular', 'TypeScript', 'HTML', 'CSS', 'Angular' 'Material', 'C#', 'ASP.NET Core Web API', 'SQL Server', 'JWT Authentication', 'Swagger'],
       github: 'https://github.com/AKASHGATAIT/Students_Management_System',
       demo: ''
     },
