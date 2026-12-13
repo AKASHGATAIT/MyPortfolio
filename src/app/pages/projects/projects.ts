@@ -14,15 +14,15 @@ export class Projects {
   projectsList = [
     {
       id: 1,
-      title: 'E-Commerce Web Application',
+      title: 'Students Management System',
       category: 'Full Stack',
       subtitle: 'Full Stack Development',
-      duration: 'January 2025 - August 2025',
+      duration: 'Jun 2026 - December 2026',
       icon: 'fa-solid fa-cart-shopping',
       color: 'blue',
-      description: 'Developed a full-stack E-Commerce application with separate user and admin dashboards. Users can browse products, manage shopping carts, place orders and make secure online payments.',
-      technologies: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'Razorpay'],
-      github: 'https://github.com/yourusername/ecommerce',
+      description: 'A full-stack Student Management System built with Angular, ASP.NET Core Web API, C#, and SQL Server, featuring JWT authentication, role-based access, and student record management with CRUD operations.',
+      technologies: ['Angular, TypeScript, HTML, CSS, Angular Material, C#, ASP.NET Core Web API, SQL Server, JWT Authentication, Swagger'],
+      github: 'https://github.com/AKASHGATAIT/Students_Management_System',
       demo: ''
     },
 
@@ -45,12 +45,12 @@ export class Projects {
       title: 'Smart Stick for Visually Impaired',
       category: 'Embedded Systems',
       subtitle: 'IoT & Embedded Systems',
-      duration: 'July 2024',
+      duration: 'July 2024 - August 2025',
       icon: 'fa-solid fa-person-walking-with-cane',
       color: 'green',
       description: 'Designed a smart assistive walking stick using ESP32 and ultrasonic sensors to detect obstacles. ESP32-CAM supports image capture and object recognition with audio alerts for users.',
       technologies: ['ESP32', 'ESP32-CAM', 'Embedded C', 'Ultrasonic Sensor', 'Servo Motor', 'Gemini API'],
-      github: 'https://github.com/yourusername/smart-stick',
+      github: 'https://github.com/AKASHGATAIT/SMART-STICK-FOR-VISUAL-DISABLE',
       demo: ''
     },
 
