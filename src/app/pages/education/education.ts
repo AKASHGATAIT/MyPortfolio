@@ -54,14 +54,14 @@ export class Education {
 
   // B.Tech Semester Results
   semesterResults = [
-    { semester: '1st Semester', sgpa: '7.50', result: 'Pass' },
-    { semester: '2nd Semester', sgpa: '7.20', result: 'Pass' },
-    { semester: '3rd Semester', sgpa: '7.65', result: 'Pass' },
-    { semester: '4th Semester', sgpa: '7.40', result: 'Pass' },
-    { semester: '5th Semester', sgpa: '7.80', result: 'Pass' },
-    { semester: '6th Semester', sgpa: '7.60', result: 'Pass' },
-    { semester: '7th Semester', sgpa: '7.50', result: 'Pass' },
-    { semester: '8th Semester', sgpa: '7.55', result: 'Pass' }
+    { semester: '1st Semester', sgpa: '6.6', result: 'Pass' },
+    { semester: '2nd Semester', sgpa: '6.67', result: 'Pass' },
+    { semester: '3rd Semester', sgpa: '7.69', result: 'Pass' },
+    { semester: '4th Semester', sgpa: '8.08', result: 'Pass' },
+    { semester: '5th Semester', sgpa: '7.24', result: 'Pass' },
+    { semester: '6th Semester', sgpa: '7.33', result: 'Pass' },
+    { semester: '7th Semester', sgpa: '8.61', result: 'Pass' },
+    { semester: '8th Semester', sgpa: '8.31', result: 'Pass' }
   ];
 
   // Higher Secondary (12th) Results
