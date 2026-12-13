@@ -35,8 +35,8 @@ export class Projects {
       icon: 'fa-solid fa-brain',
       color: 'purple',
       description: 'Developed a brain tumor detection system using YOLOv10 to identify tumors from MRI images. Trained the model using 2,000 annotated MRI images with transfer learning.',
-      technologies: ['Python', 'YOLOv10', 'Roboflow', 'Gradio', 'Machine Learning', 'Computer Vision'],
-      github: 'https://github.com/yourusername/brain-tumor-detection',
+      technologies: ['Python', 'YOLOv10', 'Roboflow', 'Machine Learning'],
+      github: 'https://github.com/AKASHGATAIT/Brain-Tumor-Detection',
       demo: ''
     },
 
